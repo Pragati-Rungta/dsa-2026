@@ -57,6 +57,7 @@ My DSA practice
 | [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0217-contains-duplicate/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0733-flood-fill](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0733-flood-fill/) | Easy |
 | [1260-shift-2d-grid](https://github.com/Pragati-Rungta/dsa-2026/tree/main/1260-shift-2d-grid/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Pragati-Rungta/dsa-2026/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Pragati-Rungta/dsa-2026/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -108,6 +109,7 @@ My DSA practice
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0733-flood-fill/) | Easy |
 | [1260-shift-2d-grid](https://github.com/Pragati-Rungta/dsa-2026/tree/main/1260-shift-2d-grid/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -139,10 +141,12 @@ My DSA practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0733-flood-fill/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0733-flood-fill/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
