@@ -54,6 +54,7 @@ My DSA practice
 | [0064-minimum-path-sum](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0064-minimum-path-sum/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0119-pascals-triangle-ii](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0217-contains-duplicate/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Pragati-Rungta/dsa-2026/tree/main/1260-shift-2d-grid/) | Easy |
@@ -106,6 +107,7 @@ My DSA practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0064-minimum-path-sum/) | Medium |
+| [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Pragati-Rungta/dsa-2026/tree/main/1260-shift-2d-grid/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -133,4 +135,16 @@ My DSA practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pragati-Rungta/dsa-2026/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/Pragati-Rungta/dsa-2026/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
